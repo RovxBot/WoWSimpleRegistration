@@ -4,7 +4,7 @@
   "type": "project",
   "license": "GPL-3.0-only",
   "require": {
-    "php": "~8.4.27 || ~8.5.12",
+    "php": "~8.4.27 || ~8.5.12 || ~8.6.0",
     "voku/anti-xss": "^4.1",
     "phpunit/php-timer": "^8.0",
     "phpmailer/phpmailer": "^7.1",
